@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "918111149483",
+    "project_id": "proyectosublivisiong07",
+    "storage_bucket": "proyectosublivisiong07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918111149483:android:0beefed5eed90d6c4bc6ee",
+        "android_client_info": {
+          "package_name": "com.mycompany.historiasdeusuarioallan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "918111149483-euqsh3o95jl1tonucg7bna443efqo91v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.historiasdeusuarioallan",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "918111149483-jaget9bia5hbrhted6v5b6tq4krve50d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMw5SKc4zO1psJcBUjmdy7h5H8lS6ua8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "918111149483-jaget9bia5hbrhted6v5b6tq4krve50d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "918111149483-7eajnm7ojdilppd0pgk06vrh1njla5t3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.historiasdeusuarioallan"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
